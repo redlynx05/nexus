@@ -5644,7 +5644,7 @@ const neoSvg=()=>NEO_BASE.replace('%ACC%',NEO_ACC[(S.eq||{}).neo]||'');let SAMPL
    1) в claude.ai — claude.use('sample') (как раньше);
    2) вне claude.ai (GitHub Pages) — веб-приложение Google Apps Script с ключом API (apps-script/Code.gs).
    LIVE_URL — адрес веб-приложения Apps Script («…/exec»). Пусто — второй путь выключен, остаются офлайн-кнопки. */
-const LIVE_URL='';
+const LIVE_URL='https://script.google.com/macros/s/AKfycbySYqGiD4XuGOEtgja1zfNjNyFP5eYdpYnPic_GDHNQ6SdMPNKrIHNvrJqH6EKJLCtvIA/exec';
 const LIVE_KEY='nexus-live-code';
 function liveCode(){let c='';try{c=localStorage.getItem(LIVE_KEY)||''}catch(e){}
   if(!c){c=(prompt('Код семьи для чата с Юлианом (его знает мама):')||'').trim();if(c)try{localStorage.setItem(LIVE_KEY,c)}catch(e){}}
