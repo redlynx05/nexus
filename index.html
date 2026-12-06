@@ -543,7 +543,7 @@ function vocab(list,n){
   }
   out.push(M("Споји енглеску реч и српски превод",shuffle(list).slice(0,4).map(w=>[w[0],w[1]])));
   out.push(M("Соедини английское слово и русский перевод",shuffle(list).slice(0,4).map(w=>[w[0],w[2]])));
-  out.push(M("Соедини сербское слово и русский перевод",shuffle(list).slice(0,4).map(w=>[w[1],w[2]])));
+  {const p=list[rnd(0,list.length-1)];out.push(T(`Напиши по-английски: ${p[2]}`,p[0].split(/\s*\/\s*/),`${p[2]} = ${p[0]}`))}
   return out;
 }
 const scr=(l,w)=>T(`Order the letters: ${l}`,w,`${l} = ${w}`);
